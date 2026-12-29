@@ -15,7 +15,7 @@ A project fits if it involves real embedded hardware, firmware, embedded Linux o
 - The repository is public, is not archived, and has a README that explains how to use it.
 - The project is usable today, not only an idea.
 - It is not already on the list.
-- For the "Built with AI" section, link to the place where the author says which AI tool was used.
+- For the "Built with AI" section, link to the place where the author says that AI was used, and name the tool if they do.
 - If it is your own project, say so in the pull request.
 
 ## Format
