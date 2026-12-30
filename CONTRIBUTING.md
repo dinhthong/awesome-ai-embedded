@@ -4,9 +4,10 @@ Thank you for helping to improve this list. Open an issue or a pull request with
 
 ## What belongs here
 
-A project fits if it involves real embedded hardware, firmware, embedded Linux or board design, and at least one of these is true:
+A project fits if it involves real embedded hardware, firmware, embedded Linux, robots or board design, and at least one of these is true:
 
 - The device uses AI, for example a voice assistant or an on-device model.
+- It is physical AI: a robot driven by AI, or a tool for training and running robot AI.
 - The tool lets an AI agent build, flash, debug, test or design hardware.
 - The firmware or system was built with an AI assistant, and the author says so publicly.
 
